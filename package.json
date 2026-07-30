@@ -1,0 +1,30 @@
+{
+    "name": "blackvault-icon-theme",
+    "displayName": "BlackVault Icons",
+    "description": "A custom Visual Studio Code file icon theme for the BlackVault engineering environment.",
+    "version": "0.0.1",
+    "publisher": "blackvaultnexus",
+
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/BlackVaultNexus/BlackVault-Icons.git"
+    },
+
+    "engines": {
+        "vscode": "^1.100.0"
+    },
+
+    "categories": [
+        "Themes"
+    ],
+
+    "contributes": {
+        "iconThemes": [
+            {
+                "id": "blackvault-icons",
+                "label": "BlackVault Icons",
+                "path": "./icon-theme.json"
+            }
+        ]
+    }
+}

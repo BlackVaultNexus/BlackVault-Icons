@@ -1,0 +1,25 @@
+{
+    "iconDefinitions": {
+        "_blackvault": {
+            "iconPath": "./icons/blackvault-icon.png"
+        }
+    },
+    "rootFolder": "_blackvault",
+"rootFolderExpanded": "_blackvault",
+
+    "folderNames": {
+        "BlackVault": "_blackvault"
+    },
+
+    "folderNamesExpanded": {
+        "BlackVault": "_blackvault"
+    },
+
+    "rootFolderNames": {
+        "BlackVault": "_blackvault"
+    },
+
+    "rootFolderNamesExpanded": {
+        "BlackVault": "_blackvault"
+    }
+}
